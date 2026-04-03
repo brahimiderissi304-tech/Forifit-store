@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>FORIFIT STORE</title>
+
+<style>
+body {
+  margin:0;
+  font-family:Arial;
+  background:#0f0f0f;
+  color:white;
+}
+
+header {
+  display:flex;
+  justify-content:space-between;
+  padding:15px 30px;
+  background:black;
+  align-items:center;
+}
+
+.logo {
+  font-size:22px;
+  font-weight:bold;
+}
+
+.hero {
+  text-align:center;
+  padding:50px 20px;
+}
+
+.hero h1 {
+  font-size:40px;
+}
+
+.products {
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+}
+
+.card {
+  background:#1a1a1a;
+  margin:15px;
+  padding:15px;
+  border-radius:10px;
+  width:250px;
+  text-align:center;
+}
+
+.card img {
+  width:100%;
+  border-radius:10px;
+}
+
+button {
+  background:#25D366;
+  color:white;
+  border:none;
+  padding:12px;
+  margin-top:10px;
+  width:100%;
+  cursor:pointer;
+  font-weight:bold;
+}
+
+button:hover {
+  background:#1ebe5d;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+  <div class="logo">FORIFIT 👕</div>
+</header>
+
+<div class="hero">
+  <h1>ملابس رياضية بجودة عالية 🔥</h1>
+  <p>اختار ستايلك دابا</p>
+</div>
+
+<div class="products">
+
+  <div class="card">
+    <img src="https://via.placeholder.com/250">
+    <h3>T-shirt Premium</h3>
+    <p>120 DH</p>
+    <button onclick="order('T-shirt Premium')">اطلب الآن</button>
+  </div>
+
+  <div class="card">
+    <img src="https://via.placeholder.com/250">
+    <h3>Jogging Sport</h3>
+    <p>250 DH</p>
+    <button onclick="order('Jogging Sport')">اطلب الآن</button>
+  </div>
+
+  <div class="card">
+    <img src="https://via.placeholder.com/250">
+    <h3>Hoodie Style</h3>
+    <p>300 DH</p>
+    <button onclick="order('Hoodie Style')">اطلب الآن</button>
+  </div>
+
+</div>
+
+<script>
+function order(product) {
+  window.location.href = "https://wa.me/212+647159867?text=بغيت نطلب " + product;
+}
+</script>
+
+</body>
+</html>
+  
